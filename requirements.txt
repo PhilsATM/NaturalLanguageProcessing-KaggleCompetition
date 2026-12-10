@@ -2,3 +2,4 @@ pandas
 matplotlib
 kagglehub
 python-dotenv
+scikit-learn
